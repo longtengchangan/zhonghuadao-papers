@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it below. / 使用本作品时，请引用以下条目。"
+type: article
+title: "Illuminating the Mind and Practicing in the World: The Zhonghua Dao Path of Awakening and Engagement"
+authors:
+  - given-names: "Lao Canglong"
+    orcid: "https://orcid.org/0009-0003-2222-8022"
+    email: "zhonghuadaolong@outlook.com"
+    affiliation: "Zhonghua Dao Research Group for Civilization and Self-Ontology"
+version: "中文 V1.2 / English V1.1"
+date-released: "2026-12-12"
+doi: "10.5281/zenodo.25126960"
+url: "https://doi.org/10.5281/zenodo.25126960"
+license: "CC-BY-4.0"
+abstract: >-
+  A theoretical and practice-oriented essay connecting Wang Yangming's unity of knowledge and action with Confucian, Buddhist, and Daoist cultivation, proposing "illuminating the mind and practicing in the world" as a path of awakening and engagement. Preprint; conceptual framework.
