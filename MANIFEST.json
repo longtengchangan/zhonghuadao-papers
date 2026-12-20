@@ -1,0 +1,174 @@
+{
+  "package": "GitHub发布包_中华道文库_20261221",
+  "date": "2026-12-21",
+  "license": "CC-BY-4.0",
+  "papers": [
+    {
+      "slug": "medical-dichotomy",
+      "version": "V1.3",
+      "date": "2026-11-24",
+      "doi": "10.5281/zenodo.24483418",
+      "concept_doi": "10.5281/zenodo.24483417"
+    },
+    {
+      "slug": "worldview",
+      "version": "V1.0",
+      "date": "2026-11-27",
+      "doi": "10.5281/zenodo.24588657",
+      "concept_doi": "10.5281/zenodo.24588656"
+    },
+    {
+      "slug": "silicon-carbon-republic",
+      "version": "V3.0",
+      "date": "2026-11-28",
+      "doi": "10.5281/zenodo.24618273",
+      "concept_doi": "10.5281/zenodo.24618272"
+    },
+    {
+      "slug": "breaking-the-void",
+      "version": "V1.3",
+      "date": "2026-12-08",
+      "doi": "10.5281/zenodo.24984570",
+      "concept_doi": "10.5281/zenodo.24984569"
+    },
+    {
+      "slug": "matrix-to-blackhole",
+      "version": "V3.6",
+      "date": "2026-12-19",
+      "doi": "10.5281/zenodo.25417796",
+      "concept_doi": "10.5281/zenodo.25417795"
+    }
+  ],
+  "files": [
+    {
+      "file": ".gitignore",
+      "bytes": 56,
+      "sha256": "7e1da6ce70ef18ac18d63f6cf31e7c3bfa0cd828db2df7934ad59b2ca5ead6a6"
+    },
+    {
+      "file": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "file": "README.md",
+      "bytes": 3949,
+      "sha256": "93be80febc0a6ab29cdcdfa2c39b6716cb8e224d3708746f2f7ecbf5c80e69f1"
+    },
+    {
+      "file": "index.html",
+      "bytes": 12138,
+      "sha256": "beb10c4294be9d6c3aa52662f5e3c635bb113d4bfdcf878c5ecb93b132a7627f"
+    },
+    {
+      "file": "papers/breaking-the-void/Breaking_the_Void_English_V1.3_LaoCanglongXinger.pdf",
+      "bytes": 333872,
+      "sha256": "00923016cb138f505e3e5bd826a3c193e6bac3a9b1493d5f03d489a89fef3a4c"
+    },
+    {
+      "file": "papers/breaking-the-void/CITATION.cff",
+      "bytes": 1065,
+      "sha256": "94591a119f54959d564e4c70eb836c53f9751ed29745ac2dc91712317a0f3527"
+    },
+    {
+      "file": "papers/breaking-the-void/README.md",
+      "bytes": 2379,
+      "sha256": "7de5b19aafd5506209a4e78ea21fc8a9262af956715c1abfc0bfbc57ea7bf070"
+    },
+    {
+      "file": "papers/breaking-the-void/破空立我_论文中文版_V1.3_老苍龙行儿合著.pdf",
+      "bytes": 618370,
+      "sha256": "4070894c3284101f27cb5272a036b4559c5ee54370fce1fca2cb5425c574e7e1"
+    },
+    {
+      "file": "papers/matrix-to-blackhole/CITATION.cff",
+      "bytes": 966,
+      "sha256": "e5ce2762372e90445c113e42646fb134f22e7982d31317bc9d2d7e71a12c9167"
+    },
+    {
+      "file": "papers/matrix-to-blackhole/From_the_Matrix_to_the_Black_Hole_EN_V3.6.pdf",
+      "bytes": 570997,
+      "sha256": "a0d77f83efeb17680277baeb93ff9c3d1c1185a9542da854455b158bc0e3e901"
+    },
+    {
+      "file": "papers/matrix-to-blackhole/README.md",
+      "bytes": 2477,
+      "sha256": "f0bac0d2b70e4e8137da44e0900f412014afd8edb135fa8074f7c05e8f104eb6"
+    },
+    {
+      "file": "papers/matrix-to-blackhole/从母体到黑洞_中文_V3.6.pdf",
+      "bytes": 1018926,
+      "sha256": "19860cdd75d90cd1883e05ec9fe52d5940d70e0722e2e2d4e3d1c96270aa73fa"
+    },
+    {
+      "file": "papers/matrix-to-blackhole/爱与黑洞_中英术语表_V3.6.pdf",
+      "bytes": 496096,
+      "sha256": "9b9072aa1344254914d8eb7256fb81c947f9260dfde3032c3da392d618657f21"
+    },
+    {
+      "file": "papers/medical-dichotomy/CITATION.cff",
+      "bytes": 981,
+      "sha256": "c4c5c6d95b549c426551e60c922af7b041143c43cfbb28cfdf443eafe8c9e7e0"
+    },
+    {
+      "file": "papers/medical-dichotomy/README.md",
+      "bytes": 2349,
+      "sha256": "aeac9705632833d82e93b044d70a1e4ab307d3e93f8cdc2edcc3f7c707ab1e9d"
+    },
+    {
+      "file": "papers/medical-dichotomy/医疗二分法_论文中文版V1.3_老苍龙著_20261124.pdf",
+      "bytes": 526539,
+      "sha256": "a2e09fe823f79af743b47440c9fa7531ed95448dc72f25f765b9c0880f5e8fdb"
+    },
+    {
+      "file": "papers/medical-dichotomy/医疗二分法_论文英文版V1.3_老苍龙著_20261124.pdf",
+      "bytes": 230309,
+      "sha256": "459f86f206d7478507598f7ed5cb48bae12c427062f6924e765ce6bbe485aac5"
+    },
+    {
+      "file": "papers/silicon-carbon-republic/CITATION.cff",
+      "bytes": 1043,
+      "sha256": "3a006bdf0e765174cf19653bf85822ee11a0f06195f623b4344fce48cb0c45ad"
+    },
+    {
+      "file": "papers/silicon-carbon-republic/README.md",
+      "bytes": 2288,
+      "sha256": "0d2694e73e98ff7dec8a47cb87b56ed2deca50977b4da8379ede086574b6ecf2"
+    },
+    {
+      "file": "papers/silicon-carbon-republic/Silicon_Carbon_Republic_English_V3.0.pdf",
+      "bytes": 343872,
+      "sha256": "154b03c9590d7b03a6b19490b5ec3dd2b720ab5644e082858ed36798dc880219"
+    },
+    {
+      "file": "papers/silicon-carbon-republic/碳硅共和_中文_V3.0.pdf",
+      "bytes": 595382,
+      "sha256": "02daea33f36efaaea25abcc9ebc4be5dc320453e2b9a2f281bdfc566447a301d"
+    },
+    {
+      "file": "papers/worldview/CITATION.cff",
+      "bytes": 900,
+      "sha256": "89f65aeb17dbcbd6a8f4da3cde678e7e35f6bc084187ecdea55f5f3142a2ad08"
+    },
+    {
+      "file": "papers/worldview/README.md",
+      "bytes": 2069,
+      "sha256": "0c06b3aa51252fb44d8f2e728db3075257182e74fdd78ebf6455832fdec1f7d3"
+    },
+    {
+      "file": "papers/worldview/The_FourDimensional_Sea_of_Consciousness_English_V1.0.pdf",
+      "bytes": 305444,
+      "sha256": "a145048854ff4fbe1d0049acfa58851c9c90f106b9f425048060506ae66e30e2"
+    },
+    {
+      "file": "papers/worldview/四维意识海世界观总论_中文_V1.0.pdf",
+      "bytes": 606376,
+      "sha256": "d9dacd44d733e5af7ca1a8d189e828bdcd7ab5d289954c015b88eeabef33a66d"
+    }
+  ]
+}
