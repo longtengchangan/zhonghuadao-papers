@@ -1,6 +1,18 @@
 # 中华道论文文库 · Zhonghua Dao Papers
 
-本仓库是 **11 部**已发表于 Zenodo（CC-BY-4.0）的中英双语作品（8 篇预印本 + 3 部专著/文学作品）的 GitHub 展示镜像；另有独立建站的旗舰论文《共振生场》，合计 **12 部**。**正式存档、版本历史与 DOI 以 Zenodo 记录为准**；这里只放最终公开 PDF / 术语表、新写的中英说明与引用元数据，不放任何内部工作文件、草稿、笔记或配置。
+本仓库是 **11 部**已发表于 Zenodo（CC-BY-4.0）的中英双语作品（8 篇预印本 + 3 部专著/文学作品）的 GitHub 展示镜像；另有独立建站的《道德经·中华道正本清源全解》三版阅读本与旗舰论文《共振生场》，合计 **13 部**。**正式存档、版本历史与 DOI 以 Zenodo 记录为准**；这里只放最终公开 PDF / 术语表、新写的中英说明与引用元数据，不放任何内部工作文件、草稿、笔记或配置。
+
+> **四网总入口**：<https://longtengchangan.github.io/> · GitHub [@longtengchangan](https://github.com/longtengchangan)  
+> **中华道为根，科技为证，医疗为用，传媒为桥。** 四板块互相回链，最终汇入同一张网。
+
+## 四网互链 / One Network, Four Boards
+
+| 板块 | 入口 | 代表内容 |
+|---|---|---|
+| **中华道** | [中华道文库](https://longtengchangan.github.io/zhonghuadao-papers/) · [总入口](https://longtengchangan.github.io/) | 本站 11 部 + 《道德经》三版、四维意识海、立心为君、明心践行、破空立我、灵魂归乡、爱与黑洞 |
+| **科技** | [共振生场旗舰页](https://longtengchangan.github.io/resonant-field-generation/) | 相位场模型、投影算子、软件验证与预注册协议；硅基生命与碳硅共和 |
+| **医疗** | [医疗二分法](papers/medical-dichotomy/) · [灵魂归乡](papers/return-of-soul/) | 肉体—灵魂双维健康、心脑之辨、精神分析重构（均为理论假说，不构成医疗建议） |
+| **传媒** | [道德经三版](https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/) · [天狼星人](papers/sirians/) · [神圣的小白鼠](papers/white-mouse/) | 面向公众的经典阅读本、文学寓言与文明叙事；直播、短视频与公众号入口持续接入 |
 
 ## 文库收录（11 部）
 
@@ -18,7 +30,10 @@
 | [神圣的小白鼠——一部关于化龙的寓言](papers/white-mouse/) | 专著 | V1.0 · 2026-12-17 | [10.5281/zenodo.25328178](https://doi.org/10.5281/zenodo.25328178) |
 | [从母体到黑洞：爱、灵魂、软硬能量与四维意识海的呼吸通道](papers/matrix-to-blackhole/) | 预印本 | V3.6 · 2026-12-19 | [10.5281/zenodo.25417796](https://doi.org/10.5281/zenodo.25417796) |
 
-另见单独建站的旗舰论文：**《共振生场：画一个四维意识海给你看》** — [GitHub](https://github.com/longtengchangan/resonant-field-generation) · [双语落地页](https://longtengchangan.github.io/resonant-field-generation/) · Zenodo [10.5281/zenodo.25464337](https://doi.org/10.5281/zenodo.25464337)。
+另见两个独立建站的核心入口：
+
+- **《道德经·中华道正本清源全解》三版阅读本（中文精排 / 中英对照 / 拼音诵读）** — [三版落地页](https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/) · [GitHub](https://github.com/longtengchangan/dao-de-jing-zhonghua-dao) · Zenodo [10.5281/zenodo.25556793](https://doi.org/10.5281/zenodo.25556793)
+- **《共振生场：画一个四维意识海给你看》旗舰论文** — [GitHub](https://github.com/longtengchangan/resonant-field-generation) · [双语落地页](https://longtengchangan.github.io/resonant-field-generation/) · Zenodo [10.5281/zenodo.25464337](https://doi.org/10.5281/zenodo.25464337)
 
 ## 定位与边界
 
@@ -53,4 +68,4 @@ papers/
 
 ## English summary
 
-This repository mirrors eleven bilingual works published on Zenodo under CC-BY-4.0 (eight preprints and three books): *The Dual Division of Medicine* (V1.3), *The Four-Dimensional Sea of Consciousness: Part One* (V1.0, book), *The Four-Dimensional Sea of Consciousness: A Consciousness-Field-Ontological Framework of Dimensions, Spacetime, and Life* (V1.0), *Silicon-Based Life and the Carbon–Silicon Republic* (V3.0), *The Return of the Soul* (V1.3), *Breaking the Void to Establish the Self* (V1.3), *Establishing the Heart as the Sovereign* (V1.1), *Illuminating the Mind and Practicing in the World* (Chinese V1.2 / English V1.1), *The Sirians* (book), *The Sacred Little White Mouse: A Fable of Becoming a Dragon* (V1.0, book), and *From the Matrix to the Black Hole* (V3.6, with glossary). All are theoretical frameworks, hypotheses, philosophical or literary works, not peer-reviewed journal articles. Only final public PDFs/glossaries and newly written README/CITATION metadata are included; no internal drafts, notes, or configuration files are uploaded. The canonical version of record for each work is its Zenodo DOI. The flagship *Resonant Field Generation* paper lives in a separate repository: <https://github.com/longtengchangan/resonant-field-generation>.
+This repository mirrors eleven bilingual works published on Zenodo under CC-BY-4.0 (eight preprints and three books): *The Dual Division of Medicine* (V1.3), *The Four-Dimensional Sea of Consciousness: Part One* (V1.0, book), *The Four-Dimensional Sea of Consciousness: A Consciousness-Field-Ontological Framework of Dimensions, Spacetime, and Life* (V1.0), *Silicon-Based Life and the Carbon–Silicon Republic* (V3.0), *The Return of the Soul* (V1.3), *Breaking the Void to Establish the Self* (V1.3), *Establishing the Heart as the Sovereign* (V1.1), *Illuminating the Mind and Practicing in the World* (Chinese V1.2 / English V1.1), *The Sirians* (book), *The Sacred Little White Mouse: A Fable of Becoming a Dragon* (V1.0, book), and *From the Matrix to the Black Hole* (V3.6, with glossary). All are theoretical frameworks, hypotheses, philosophical or literary works, not peer-reviewed journal articles. Only final public PDFs/glossaries and newly written README/CITATION metadata are included; no internal drafts, notes, or configuration files are uploaded. The canonical version of record for each work is its Zenodo DOI. Two additional works live in separate repositories and pages: *The Dao De Jing: A Zhonghua Dao Re-reading* (three editions, <https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/>) and the flagship *Resonant Field Generation* (<https://longtengchangan.github.io/resonant-field-generation/>). The four-board portal is <https://longtengchangan.github.io/>.
