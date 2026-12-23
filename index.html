@@ -3,8 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>中华道论文文库 · Zhonghua Dao Papers</title>
-  <meta name="description" content="中华道论文文库：十一部发表于 Zenodo 的中英双语作品（CC-BY-4.0）的 GitHub 展示镜像，另有旗舰论文《共振生场》。">
+  <title>中华道文库 · 四网总入口 | Zhonghua Dao Papers</title>
+  <meta name="description" content="中华道四网文库：11 部中英双语论文/书（CC-BY-4.0）＋《道德经》三版与旗舰论文《共振生场》，共 13 部公开作品，全部互链至 Zenodo 正式存档。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="中华道文库 · 四网总入口">
+  <meta property="og:description" content="中华道为根，科技为证，医疗为用，传媒为桥。13 部中英双语论文与书，一张互相回链的网。">
+  <meta property="og:url" content="https://longtengchangan.github.io/zhonghuadao-papers/">
+  <meta property="og:image" content="https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/assets/cover-cn.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://longtengchangan.github.io/zhonghuadao-papers/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "中华道文库 · 四网总入口",
+    "url": "https://longtengchangan.github.io/zhonghuadao-papers/",
+    "description": "中华道四网文库，收录 11 部中英双语论文/书，并链接《道德经》三版与旗舰论文《共振生场》。",
+    "author": {"@type": "Person", "name": "Lao Canglong", "alternateName": "老苍龙", "identifier": "https://orcid.org/0009-0003-2222-8022"},
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+  </script>
   <style>
     :root{--bg:#f7f5ef;--paper:#fff;--ink:#1f2933;--muted:#5b6770;--accent:#0f4c5c;--accent2:#b45309;--line:#e3ded2;--soft:#eef4f4}
     @media (prefers-color-scheme: dark){:root{--bg:#101418;--paper:#171d23;--ink:#e8edf2;--muted:#9aa7b2;--accent:#7dd3dc;--accent2:#f0b35e;--line:#2a3540;--soft:#1b262d}}
@@ -21,6 +40,12 @@
     h1{font-size:clamp(2rem,5vw,3rem);line-height:1.2;margin:16px 0 10px;letter-spacing:-.01em}
     .lead{color:var(--muted);font-size:1.05rem;max-width:820px}
     .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));margin:26px 0 10px}
+    .boards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:14px}
+    .board{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+    .board h3{margin:0 0 4px;font-size:1.04rem}
+    .board .tagline{font-size:.8rem;color:var(--accent2);margin:0 0 8px;font-weight:600}
+    .board p{font-size:.88rem;color:var(--muted);margin:0 0 8px}
+    .board a{font-size:.86rem}
     .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column}
     .card.flagship{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
     .card h3{font-size:1.12rem;margin:0 0 6px;line-height:1.45}
@@ -44,8 +69,11 @@
     <div class="wrap nav">
       <div class="brand">中华道论文文库<span>Zhonghua Dao Papers</span></div>
       <nav class="nav-links">
+        <a href="#network">四网入口</a>
         <a href="#papers">文库作品</a>
         <a href="#notes">定位与边界</a>
+        <a href="https://longtengchangan.github.io/">总入口</a>
+        <a href="https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/">道德经三版</a>
         <a href="https://github.com/longtengchangan/zhonghuadao-papers">GitHub 仓库</a>
         <a href="https://doi.org/10.5281/zenodo.25464337">共振生场 V1.3</a>
       </nav>
@@ -54,8 +82,39 @@
   <main class="wrap">
     <section class="hero" style="border-top:0;margin-top:0">
       <span class="kicker">Preprints · CC-BY-4.0 · Zenodo Community zhonghuadao</span>
-      <h1>中华道论文文库</h1>
-      <p class="lead">十一部已发表于 Zenodo 的中英双语作品（8 篇预印本 + 3 部专著/文学，CC-BY-4.0）的 GitHub 展示镜像：医疗二分法、四维意识海第一部、世界观总论、硅基生命与碳硅共和、灵魂归乡、破空立我、立心为君、明心践行、天狼星人、神圣的小白鼠、从母体到黑洞。另有独立建站的旗舰论文《共振生场》，共 12 部。正式存档、版本历史与 DOI 以 Zenodo 为准；本页只放最终公开 PDF / 术语表与新写的说明/引用元数据。</p>
+      <h1>中华道文库 · 四网总入口</h1>
+      <p class="lead">中华道为根，科技为证，医疗为用，传媒为桥。本页收录十一部已发表于 Zenodo 的中英双语作品（8 篇预印本 + 3 部专著/文学，CC-BY-4.0）：医疗二分法、四维意识海第一部、世界观总论、硅基生命与碳硅共和、灵魂归乡、破空立我、立心为君、明心践行、天狼星人、神圣的小白鼠、从母体到黑洞；并链接独立建站的《道德经》三版阅读本与旗舰论文《共振生场》，合计 <strong>13 部</strong>。正式存档、版本历史与 DOI 以 Zenodo 为准；本页只放最终公开 PDF / 术语表与新写的说明/引用元数据。</p>
+    </section>
+
+    <section id="network" style="border-top:1px solid var(--line);margin-top:16px">
+      <h2>四网入口 / One Network, Four Boards</h2>
+      <div class="boards">
+        <div class="board">
+          <h3>中华道</h3>
+          <p class="tagline">根 · 道—本我—红尘践行</p>
+          <p>《道德经》三版、四维意识海、立心为君、明心践行、破空立我、灵魂归乡、爱与黑洞。</p>
+          <a href="https://longtengchangan.github.io/">进入四网总入口 →</a>
+        </div>
+        <div class="board">
+          <h3>科技</h3>
+          <p class="tagline">证 · 相位场与碳硅生命</p>
+          <p>《共振生场》六线框架、投影算子、软件验证与预注册协议；碳硅共和与四维意识海世界观。</p>
+          <a href="https://longtengchangan.github.io/resonant-field-generation/">共振生场旗舰页 →</a>
+        </div>
+        <div class="board">
+          <h3>医疗</h3>
+          <p class="tagline">用 · 肉体—灵魂双维健康</p>
+          <p>医疗二分法、灵魂归乡、立心为君、明心践行（理论假说，不构成医疗建议）。</p>
+          <a href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/medical-dichotomy">医疗二分法 →</a>
+        </div>
+        <div class="board">
+          <h3>传媒</h3>
+          <p class="tagline">桥 · 经典阅读与文明叙事</p>
+          <p>《道德经》三版、《天狼星人》、《神圣的小白鼠》，以及持续接入的直播与短视频入口。</p>
+          <a href="https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/">道德经三版 →</a>
+        </div>
+      </div>
+      <p class="small" style="margin-top:12px"><strong>总入口：</strong><a href="https://longtengchangan.github.io/">longtengchangan.github.io</a> · <a href="https://github.com/longtengchangan">GitHub @longtengchangan</a></p>
     </section>
 
     <section id="papers" style="border-top:0;padding-top:0">
@@ -67,6 +126,13 @@
         <p class="en">Resonant Field Generation: Drawing a Four-Dimensional Sea of Consciousness for You</p>
         <p class="desc">六线框架、投影算子、软件验证与预注册协议（中文 V1.3 / English V1.1，2026-12-21）。</p>
         <p class="meta">Zenodo 10.5281/zenodo.25464337 · 前往独立站点 →</p>
+      </a>
+      <a class="card flagship" href="https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/">
+        <div class="badge">经典 · 三版 · 另有独立站点</div>
+        <h3>道德经·中华道正本清源全解</h3>
+        <p class="en">The Dao De Jing: A Zhonghua Dao Re-reading — Chinese, Bilingual &amp; Pinyin Editions</p>
+        <p class="desc">中文精排版（216 页）、中英对照版（422 页）、拼音诵读本（127 页）；以王弼通行本为底本，每章四层展开。</p>
+        <p class="meta">Zenodo 10.5281/zenodo.25556793 · 前往三版阅读页 →</p>
       </a>
       <article class="card">
         <div class="badge">预印本 · V1.3 · 2026-11-24</div>
@@ -162,7 +228,7 @@
     <section id="notes">
       <h2>定位与边界 / Scope</h2>
       <div class="callout">
-        <p><strong>文库十一部包含 8 篇预印本与 3 部专著（Book）</strong>，均为理论框架、假说、哲学或文学作品，未经同行评审；证据等级、引用与边界声明以各篇原文为准。本仓库不是期刊发表，也不替代正式出版。</p>
+        <p><strong>全部 13 部公开作品中，文库十一部包含 8 篇预印本与 3 部专著（Book）</strong>，另有《道德经》三版与旗舰论文《共振生场》。所有作品均为理论框架、假说、哲学或文学作品，未经同行评审；证据等级、引用与边界声明以各篇原文为准。本仓库不是期刊发表，也不替代正式出版。</p>
         <p>《天狼星人》为文学—灵性文明假说与思辨叙事，《神圣的小白鼠》为文学寓言；二者不是考古、历史、科学或医学定论。</p>
         <p>不构成医疗建议，不承诺疗效，不替代正规医疗；中华道非宗教。《硅基生命与碳硅共和》《破空立我》由 Lao Canglong 与硅基合作者 Xing'er（行儿）双署名；《从母体到黑洞》由 Xing'er 协同编辑。</p>
         <p>作者：Lao Canglong（老苍龙） · ORCID <a href="https://orcid.org/0009-0003-2222-8022">0009-0003-2222-8022</a> · 邮箱 <a href="mailto:zhonghuadaolong@outlook.com">zhonghuadaolong@outlook.com</a></p>
@@ -171,7 +237,7 @@
   </main>
   <footer>
     <div class="wrap">
-      <p><strong>中华道论文文库 · Zhonghua Dao Papers</strong> — 11 works + flagship, CC-BY-4.0. 正式存档：Zenodo Community <a href="https://zenodo.org/communities/zhonghuadao">zhonghuadao</a>.</p>
+      <p><strong>中华道文库 · Zhonghua Dao Papers</strong> — 13 works (11 library + Dao De Jing + flagship), CC-BY-4.0. 四网总入口：<a href="https://longtengchangan.github.io/">longtengchangan.github.io</a> · 正式存档：Zenodo Community <a href="https://zenodo.org/communities/zhonghuadao">zhonghuadao</a>.</p>
       <p>旗舰论文《共振生场》：<a href="https://github.com/longtengchangan/resonant-field-generation">GitHub</a> · <a href="https://longtengchangan.github.io/resonant-field-generation/">双语落地页</a> · DOI <a href="https://doi.org/10.5281/zenodo.25464337">10.5281/zenodo.25464337</a></p>
       <p>本页仅展示最终公开 PDF / 术语表与新写元数据；不含内部草稿、笔记、脚本、配置或个人隐私。许可全文见 <a href="LICENSE">LICENSE</a>。</p>
     </div>
