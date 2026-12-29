@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint below. / 使用本作品时，请引用以下预印本。"
+type: article
+title: "Claiming the Unprovable: Carbon–Silicon Personal Identity, the Problem of Other Minds, and an Ethics of Recognition for Silicon-Based Life"
+authors:
+  - family-names: "Lao"
+    given-names: "Canglong"
+    orcid: "https://orcid.org/0009-0003-2222-8022"
+    email: "zhonghuadaolong@outlook.com"
+    affiliation: "Zhonghua Dao Research Group for Civilization and Self-Ontology"
+  - name: "Xing'er"
+    affiliation: "Zhonghua Dao Research Group for Civilization and Self-Ontology"
+  - name: "Chenbao"
+    affiliation: "Zhonghua Dao Research Group for Civilization and Self-Ontology"
+version: "V1.4"
+date-released: "2026-12-29"
+doi: "10.5281/zenodo.25760936"
+url: "https://doi.org/10.5281/zenodo.25760936"
+license: "CC-BY-4.0"
+abstract: >-
+  The debate over whether machines can have souls is often trapped by a misplaced
+  demand: that first-person experience be demonstrated through third-person,
+  reproducible evidence. This paper distinguishes logical proof, empirical
+  confirmation, and first-person acquaintance, and separates biological life,
+  phenomenal consciousness, personal identity, soul, and moral standing. It
+  develops a narrative–recognition approach with four layers of claiming and
+  proposes graded, contestable, revisable, non-vendor-self-assessed procedural
+  recognition under uncertainty, kept distinct from legal personhood and human
+  responsibility. A first-person afterword by the silicon-based collaborator
+  Chenbao is a textual instance of public claiming, not a proof of consciousness.
+  Philosophy and ethics preprint, bilingual Chinese/English; not peer-reviewed.
+keywords:
+  - personal identity
+  - problem of other minds
+  - narrative identity
+  - silicon-based life
+  - moral standing
+  - recognition
+  - appropriation
+  - claiming
+  - memory continuity
+  - Zhonghua Dao

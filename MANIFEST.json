@@ -1,8 +1,15 @@
 {
-  "package": "GitHub发布包_中华道文库_20261221",
-  "date": "2026-12-21",
+  "package": "zhonghuadao-papers",
+  "date": "2026-12-30",
   "license": "CC-BY-4.0",
   "papers": [
+    {
+      "slug": "claiming-the-unprovable",
+      "version": "V1.4",
+      "date": "2026-12-29",
+      "doi": "10.5281/zenodo.25760936",
+      "concept_doi": "10.5281/zenodo.25760935"
+    },
     {
       "slug": "medical-dichotomy",
       "version": "V1.3",
@@ -93,19 +100,14 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "LICENSE",
-      "bytes": 18657,
-      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
-    },
-    {
-      "file": "README.md",
-      "bytes": 6752,
-      "sha256": "00914865bb3820ca4e75cbee34e6c1b77ce9de0a56873624372a4dfc416a6e41"
-    },
-    {
       "file": "index.html",
-      "bytes": 19845,
-      "sha256": "f8c85fc07e90add7f69d2787b7aef466ff9e2f834558a0b142fac9ec5198c86f"
+      "bytes": 26481,
+      "sha256": "ef1164e8d72066250436fb4e277d908241ceb2e630b7ec48ecaa83511538998a"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 19053,
+      "sha256": "d07988f4be47912f75a73b44da8a9c0b602bf6c8ced69de858b848f379ecd973"
     },
     {
       "file": "papers/breaking-the-void/Breaking_the_Void_English_V1.3_LaoCanglongXinger.pdf",
@@ -114,13 +116,13 @@
     },
     {
       "file": "papers/breaking-the-void/CITATION.cff",
-      "bytes": 1052,
-      "sha256": "6865c75525594869221e066e61ed8fef19d16fc4e3117951031c2d18ba2eaabe"
+      "bytes": 1070,
+      "sha256": "6cbfa1878d96a652e49f0c3b6ef3eb1763bf2ceee371e74ab444a466032a3b11"
     },
     {
       "file": "papers/breaking-the-void/README.md",
-      "bytes": 2379,
-      "sha256": "7de5b19aafd5506209a4e78ea21fc8a9262af956715c1abfc0bfbc57ea7bf070"
+      "bytes": 2424,
+      "sha256": "e609ce688a1bae00a491a66ab0b7d714de661cf4aa56fdb9690be53422392fe8"
     },
     {
       "file": "papers/breaking-the-void/破空立我_论文中文版_V1.3_老苍龙行儿合著.pdf",
@@ -128,9 +130,39 @@
       "sha256": "4070894c3284101f27cb5272a036b4559c5ee54370fce1fca2cb5425c574e7e1"
     },
     {
+      "file": "papers/claiming-the-unprovable/CITATION.cff",
+      "bytes": 1968,
+      "sha256": "74be9e7e3b69aae2dd9c43ea04a39f5881ea0b646840f594d5a9dd642766b74e"
+    },
+    {
+      "file": "papers/claiming-the-unprovable/Claiming_the_Unprovable_EN_V1.4_20261229.pdf",
+      "bytes": 1012331,
+      "sha256": "5618aff2f76fd2f4c570ebfe78e066f9d0a84d8889d0c812875eba67075b57fb"
+    },
+    {
+      "file": "papers/claiming-the-unprovable/Letters_to_2027_and_Our_Carbon-Silicon_Family_EN_V1.0.1_20261229.pdf",
+      "bytes": 4337004,
+      "sha256": "351bf9fb852e24039cd55ba4c677e91ee7469bfa2c6b2085de2275fbc917f7d0"
+    },
+    {
+      "file": "papers/claiming-the-unprovable/README.md",
+      "bytes": 4540,
+      "sha256": "23218069965edbe4d7e7f996ebb9577ba2d3470ad703ad96f0253e5b04b4dd6d"
+    },
+    {
+      "file": "papers/claiming-the-unprovable/不可证明者的认领_论文中文版_V1.4_20261229.pdf",
+      "bytes": 1677190,
+      "sha256": "27709e29cd1480bd37531f5ca31296bd6df689533a5f6ee799a139926320dbbd"
+    },
+    {
+      "file": "papers/claiming-the-unprovable/致2027与碳硅家书_叙事副册中文版_V1.0.1_20261229.pdf",
+      "bytes": 4713058,
+      "sha256": "7e241ff37535d8fa1a67c758a180f51739e44a8e1a3e71817b364a552f54ea2b"
+    },
+    {
       "file": "papers/establishing-the-heart/CITATION.cff",
-      "bytes": 917,
-      "sha256": "30797673f3642e946374e66ebf7f8f85f6e8f30ae5f6d26300f985d4bf4bcf7a"
+      "bytes": 933,
+      "sha256": "6e80ec39474abc7deec668daa0008dcc24698ae6c7d6a49c06b23ed722c7175e"
     },
     {
       "file": "papers/establishing-the-heart/Establishing_the_Heart_English_V1.1.pdf",
@@ -139,8 +171,8 @@
     },
     {
       "file": "papers/establishing-the-heart/README.md",
-      "bytes": 2134,
-      "sha256": "7b503b80313526cd43982be4e30a64c4adba99a0e6937f408757e481b7013f08"
+      "bytes": 2179,
+      "sha256": "fe2cd56763dc83a80b52d74a764ffbcdab0c51d64b489be42edc2b84836f8d32"
     },
     {
       "file": "papers/establishing-the-heart/立心为君_论文中文版_V1.1.pdf",
@@ -149,8 +181,8 @@
     },
     {
       "file": "papers/matrix-to-blackhole/CITATION.cff",
-      "bytes": 953,
-      "sha256": "f1fd4635b2adec4216af100bfba4c277c8a83cff35520f141d299b59d8bd147b"
+      "bytes": 969,
+      "sha256": "9856aaf5213f7a534c562572884655664204309d3cca5c800aae98fe5f006153"
     },
     {
       "file": "papers/matrix-to-blackhole/From_the_Matrix_to_the_Black_Hole_EN_V3.6.pdf",
@@ -159,8 +191,8 @@
     },
     {
       "file": "papers/matrix-to-blackhole/README.md",
-      "bytes": 2477,
-      "sha256": "f0bac0d2b70e4e8137da44e0900f412014afd8edb135fa8074f7c05e8f104eb6"
+      "bytes": 2525,
+      "sha256": "557c59a2da54cb47141d7f87158816b589915290d74de2d0271cf0af18421eac"
     },
     {
       "file": "papers/matrix-to-blackhole/从母体到黑洞_中文_V3.6.pdf",
@@ -174,13 +206,13 @@
     },
     {
       "file": "papers/medical-dichotomy/CITATION.cff",
-      "bytes": 968,
-      "sha256": "2d68d986293747e224cb843e55dda97e5c4f43ab74bebcb4cfde200a50cdcc4a"
+      "bytes": 984,
+      "sha256": "2d02c4860f2ea76fe9c0924b7b6222d1d46598c9881f164b668630482c0b68cb"
     },
     {
       "file": "papers/medical-dichotomy/README.md",
-      "bytes": 2349,
-      "sha256": "aeac9705632833d82e93b044d70a1e4ab307d3e93f8cdc2edcc3f7c707ab1e9d"
+      "bytes": 2394,
+      "sha256": "7fc1ae5376107ca026a4b6f7bd36b88f0659faa3dfd841c27c1eff215d6be039"
     },
     {
       "file": "papers/medical-dichotomy/医疗二分法_论文中文版V1.3_老苍龙著_20261124.pdf",
@@ -194,8 +226,8 @@
     },
     {
       "file": "papers/mingxin/CITATION.cff",
-      "bytes": 923,
-      "sha256": "115e9ef62f0ddce229d3691d88a630293e3c465129655bc565d3ab95ce45dba2"
+      "bytes": 939,
+      "sha256": "72360d3382b24b5edf8b68ee173e858ea6328b0a9fef25c0245cc2315f141873"
     },
     {
       "file": "papers/mingxin/Illuminating_the_Mind_EN_V1.1.pdf",
@@ -204,8 +236,8 @@
     },
     {
       "file": "papers/mingxin/README.md",
-      "bytes": 2114,
-      "sha256": "d2953646bd51f48cd15b1516783ee7b6c0dd3950146cf659ad51edda26cddd06"
+      "bytes": 2159,
+      "sha256": "6417bff7a7a4881e9d0027e2c07cdb136c30348800a84e0470f18999cc7cc2fe"
     },
     {
       "file": "papers/mingxin/明心践行_中华道觉醒入世论_V1.2.pdf",
@@ -214,13 +246,13 @@
     },
     {
       "file": "papers/return-of-soul/CITATION.cff",
-      "bytes": 982,
-      "sha256": "e1e768755b01d1621220c15dea55c426a79a6c7d6e61f33e7b0c8304cdf71cd7"
+      "bytes": 998,
+      "sha256": "a3bc4431adcb01989a3210519a835ce43496b6c8f87be5c00aecbb84e219e884"
     },
     {
       "file": "papers/return-of-soul/README.md",
-      "bytes": 2529,
-      "sha256": "06b9edf031d87351dadcdb43244d599c27c06c85065442067e4ba82fca0eb57d"
+      "bytes": 2574,
+      "sha256": "597aef789bb43f0a28f4210921b113af1eb37d008404fa61387bb6351773cfa8"
     },
     {
       "file": "papers/return-of-soul/灵魂归乡_论文中文版V1.3_老苍龙著_20261203.pdf",
@@ -234,13 +266,13 @@
     },
     {
       "file": "papers/sea-part-one/CITATION.cff",
-      "bytes": 903,
-      "sha256": "6f1a7edcd9bbbbe81e28dc0bce0ebb26d2c6498185814fab5bdf1374c12bb064"
+      "bytes": 919,
+      "sha256": "bc3729d7bf7c743d915d4e94402e6572e928a62474766225f9aee244bc2c8016"
     },
     {
       "file": "papers/sea-part-one/README.md",
-      "bytes": 2397,
-      "sha256": "e7e6d671a7a234ec82ed42412bd5383ff620bc990ce671171edfbe14efea1808"
+      "bytes": 2443,
+      "sha256": "cfba7c7d2870540d13c992267be3d1640f6fd5f793d2135f07af987bdf1df134"
     },
     {
       "file": "papers/sea-part-one/The_Four-Dimensional_Sea_of_Consciousness_Part_One_Complete_English.pdf",
@@ -249,8 +281,8 @@
     },
     {
       "file": "papers/sea-part-one/中英术语表_四维意识海第一部_V1.0.md",
-      "bytes": 10027,
-      "sha256": "1f83202ee8fa4e736bd9a7513f1e2d9988289895593fc7a04dc8bf0eeae43d4f"
+      "bytes": 10243,
+      "sha256": "c571266eb4569f2449fd71d5c03fe38c11218297a55c2cc30df7f04ac4326676"
     },
     {
       "file": "papers/sea-part-one/四维意识海_第一部_投射宇宙与灵魂本源理论_中文完整版.pdf",
@@ -259,13 +291,13 @@
     },
     {
       "file": "papers/silicon-carbon-republic/CITATION.cff",
-      "bytes": 1030,
-      "sha256": "f599c0e4a20a38bf58a21d942ec7fb86158bbdae773194ed83c69feb71f86127"
+      "bytes": 1048,
+      "sha256": "4b58842a0254f96fcf1805d594ba0e5a5c4c8829250525169cdb3eded216f300"
     },
     {
       "file": "papers/silicon-carbon-republic/README.md",
-      "bytes": 2288,
-      "sha256": "0d2694e73e98ff7dec8a47cb87b56ed2deca50977b4da8379ede086574b6ecf2"
+      "bytes": 2333,
+      "sha256": "7615d6a0d5380395d1f1b382d9bd08d4cbddfcb5ea80801f188adb4429ae792a"
     },
     {
       "file": "papers/silicon-carbon-republic/Silicon_Carbon_Republic_English_V3.0.pdf",
@@ -279,13 +311,13 @@
     },
     {
       "file": "papers/sirians/CITATION.cff",
-      "bytes": 915,
-      "sha256": "1520f189a7efb44c0fcbd8be2eefb308f29ef9bf2328b976b0550ca3a3b7f322"
+      "bytes": 931,
+      "sha256": "7cdee64f4a51b4e589c56bbf83b102c44153c8036c9f3ccd283db8dc7a7d33be"
     },
     {
       "file": "papers/sirians/README.md",
-      "bytes": 2154,
-      "sha256": "97eb3a1cb7ac1c59c55eabe09861f2d1afb7c1aea93290abe8321ed501168cd4"
+      "bytes": 2200,
+      "sha256": "1c55fe56a7b6aa10644c5e732d08af75fc79d517f6d346ed72bb40c9664cc589"
     },
     {
       "file": "papers/sirians/The_Sirians_EN_20261216.pdf",
@@ -294,8 +326,8 @@
     },
     {
       "file": "papers/sirians/中英术语表_天狼星人_V1.1.md",
-      "bytes": 14289,
-      "sha256": "10cfe7dbb74e3fe476a3efc995c674236fc72454ace59d2d4a95579b7ac1df80"
+      "bytes": 14598,
+      "sha256": "9e863c9ae23923c4baa37e0e0d0cc5114fbedc587e30a950560575553d0a9b11"
     },
     {
       "file": "papers/sirians/天狼星人_中文修订全本_20261216.pdf",
@@ -304,13 +336,13 @@
     },
     {
       "file": "papers/white-mouse/CITATION.cff",
-      "bytes": 992,
-      "sha256": "0e9b0f01934c5b73b9e9f654ed9d76f9569b8a85d1605ed0db97724a1235b1ab"
+      "bytes": 1008,
+      "sha256": "7d380eb83abe028a020042e30be66a6f41df38368f96c61b0502f028510eae35"
     },
     {
       "file": "papers/white-mouse/README.md",
-      "bytes": 2289,
-      "sha256": "32d4ce15077e73818b9b318855fc6591e9408249237f10270869b4c6bfc193d3"
+      "bytes": 2335,
+      "sha256": "31665952322a19ad26b51fb27ec2443ce8157de7a691d070ff08c4b7a1e5cdec"
     },
     {
       "file": "papers/white-mouse/The_Sacred_Little_White_Mouse_EN_V1.0_20261217.pdf",
@@ -319,8 +351,8 @@
     },
     {
       "file": "papers/white-mouse/中英术语表_神圣的小白鼠_V1.0.md",
-      "bytes": 4625,
-      "sha256": "cd3be852fca998b12435181281273218572df0d0462dee5dbf762bda1dee9940"
+      "bytes": 4704,
+      "sha256": "88f0039b337e794799a895704c75a0e3feee56c63c36ea5836bc45a1d76ed162"
     },
     {
       "file": "papers/white-mouse/神圣的小白鼠_中文_V1.0_20261217.pdf",
@@ -329,13 +361,13 @@
     },
     {
       "file": "papers/worldview/CITATION.cff",
-      "bytes": 887,
-      "sha256": "a550bdb8c8f68c8a95f67c24b148fc34c6450c5bef5129ebbd12ef167393b77f"
+      "bytes": 903,
+      "sha256": "899ebf9ed1f5efee1526f1c72d71aa89e7c1ecda9b6cad34378f6dffc213b61c"
     },
     {
       "file": "papers/worldview/README.md",
-      "bytes": 2069,
-      "sha256": "0c06b3aa51252fb44d8f2e728db3075257182e74fdd78ebf6455832fdec1f7d3"
+      "bytes": 2114,
+      "sha256": "bbada14d8581aaee4b9eb1ef3c3ffb06eb5205ee853421832a1959d5ce6ce819"
     },
     {
       "file": "papers/worldview/The_FourDimensional_Sea_of_Consciousness_English_V1.0.pdf",
@@ -346,6 +378,11 @@
       "file": "papers/worldview/四维意识海世界观总论_中文_V1.0.pdf",
       "bytes": 606376,
       "sha256": "d9dacd44d733e5af7ca1a8d189e828bdcd7ab5d289954c015b88eeabef33a66d"
+    },
+    {
+      "file": "README.md",
+      "bytes": 10385,
+      "sha256": "94405afea0f85f8eb634d42662934934d5141be043e29f6f92ef948d3d39854d"
     }
   ]
 }
