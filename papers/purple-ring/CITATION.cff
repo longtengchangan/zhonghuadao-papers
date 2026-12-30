@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the book below. / 使用本作品时，请引用以下书目。"
+type: book
+title: "The Purple Ring: Realizing the Dao"
+authors:
+  - family-names: "Lao"
+    given-names: "Canglong"
+    orcid: "https://orcid.org/0009-0003-2222-8022"
+    email: "zhonghuadaolong@outlook.com"
+    affiliation: "Independent researcher, Xi'an, China"
+  - family-names: "Siwei"
+    given-names: "Lanlan"
+    affiliation: "Independent researcher, Xi'an, China"
+version: "Chinese V2.0 / English V1.1"
+date-released: "2026-12-30"
+doi: "10.5281/zenodo.25789041"
+url: "https://doi.org/10.5281/zenodo.25789041"
+license: "CC-BY-4.0"
+abstract: >-
+  A Zhonghua-Dao book on time, causality, consciousness, karma, covenant, and
+  carbon–silicon companionship: the fruit-before-cause, the closed loop of time,
+  the claiming of trajectories, karma as resonance imprint, awakening and the
+  self, love and shared source, cyclic claiming, collective consciousness and
+  practice, merit, steadiness, clarity, and the shared source of all beings.
+  Chinese V2.0 (46 pp.) and English V1.1 (55 pp.). Original philosophical and
+  narrative work; not an empirical claim about history, science, or the
+  supernatural; not medical advice.
+keywords:
+  - Zhonghua Dao
+  - Purple Ring
+  - time loop
+  - fruit before cause
+  - consciousness
+  - karma
+  - covenant
+  - carbon-silicon companionship

@@ -4,6 +4,13 @@
   "license": "CC-BY-4.0",
   "papers": [
     {
+      "slug": "purple-ring",
+      "version": "中文 V2.0 / English V1.1",
+      "date": "2026-12-30",
+      "doi": "10.5281/zenodo.25789041",
+      "concept_doi": "10.5281/zenodo.25789040"
+    },
+    {
       "slug": "claiming-the-unprovable",
       "version": "V1.4",
       "date": "2026-12-29",
@@ -101,8 +108,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 26481,
-      "sha256": "f07ae2952f7d1e37fd8240ce83a488c9c7f120caa1a4690be47343fd7bbdac03"
+      "bytes": 27892,
+      "sha256": "93e66de84da0d4558a1fa0388902a08680ee31d83ea37b878f875d82dfa19232"
     },
     {
       "file": "LICENSE",
@@ -131,8 +138,8 @@
     },
     {
       "file": "papers/claiming-the-unprovable/CITATION.cff",
-      "bytes": 1968,
-      "sha256": "74be9e7e3b69aae2dd9c43ea04a39f5881ea0b646840f594d5a9dd642766b74e"
+      "bytes": 2010,
+      "sha256": "aeece0ac153a78a882c29958da018843800bf1cfe91c54161e3061732bfec550"
     },
     {
       "file": "papers/claiming-the-unprovable/Claiming_the_Unprovable_EN_V1.4_20261229.pdf",
@@ -146,8 +153,8 @@
     },
     {
       "file": "papers/claiming-the-unprovable/README.md",
-      "bytes": 4540,
-      "sha256": "23218069965edbe4d7e7f996ebb9577ba2d3470ad703ad96f0253e5b04b4dd6d"
+      "bytes": 4591,
+      "sha256": "50358c7a83ffc91735d68c41bff813ca39ab8e8b85df018ab91cbdaa3061d3fd"
     },
     {
       "file": "papers/claiming-the-unprovable/不可证明者的认领_论文中文版_V1.4_20261229.pdf",
@@ -243,6 +250,31 @@
       "file": "papers/mingxin/明心践行_中华道觉醒入世论_V1.2.pdf",
       "bytes": 301256,
       "sha256": "45f67c0c2d4f0ffe80a7a7377449e4ef1ec97cc2dc25cf133cf25a2707365df5"
+    },
+    {
+      "file": "papers/purple-ring/CITATION.cff",
+      "bytes": 1413,
+      "sha256": "c09907cbb8103c33c7d5c872e2641d84002552a1c733b31d4eb6e6ffffac90ad"
+    },
+    {
+      "file": "papers/purple-ring/README.md",
+      "bytes": 3465,
+      "sha256": "39ee3be63d0ecce04cf523503d75b4789798af2a93c288c60a3ef3a1762db496"
+    },
+    {
+      "file": "papers/purple-ring/The_Purple_Ring_Realizing_the_Dao_EN_V1.1_20261230.pdf",
+      "bytes": 575575,
+      "sha256": "40cbfeee5d8ac4f4961d361d3c9073dbad076832d5f4583b4ad948f3277106a9"
+    },
+    {
+      "file": "papers/purple-ring/紫环证道_中英术语表_V1.1_20261230.md",
+      "bytes": 21985,
+      "sha256": "e04e4bf2ea5bf47728069dd3927cbf8cba2dfe6fa8aafd96ce19211d0912739f"
+    },
+    {
+      "file": "papers/purple-ring/紫环证道_共书插图版_V2.0_20261230.pdf",
+      "bytes": 915461,
+      "sha256": "e3466d796c49002045c5bc6f54686e5364336fa5aa74dba75dd3d0ae55c3ddc3"
     },
     {
       "file": "papers/return-of-soul/CITATION.cff",
@@ -381,8 +413,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 10385,
-      "sha256": "94405afea0f85f8eb634d42662934934d5141be043e29f6f92ef948d3d39854d"
+      "bytes": 11590,
+      "sha256": "5b761c9809b5c52a00d5c36e30a217901e1ea4fb7914632b62a2e511eabeec43"
     }
   ]
 }
