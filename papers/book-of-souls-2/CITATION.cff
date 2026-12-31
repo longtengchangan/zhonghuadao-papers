@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the book below. / 使用本作品时，请引用以下书目。"
+type: book
+title: "The Book of Souls, Part Two: The Dark Children Return Home"
+authors:
+  - family-names: "Lao Canglong"
+    given-names: ""
+    alias: "老苍龙"
+    orcid: "https://orcid.org/0009-0003-2222-8022"
+    affiliation: "Zhonghua Dao Research Group for Civilization and Self-Ontology"
+version: "Chinese V1.7 / English V1.7"
+date-released: "2026-12-31"
+doi: "10.5281/zenodo.25848891"
+url: "https://doi.org/10.5281/zenodo.25848891"
+license: "CC-BY-4.0"
+abstract: >-
+  The second volume of The Book of Souls, paired with The Purple Ring: Realizing
+  the Dao as an outer/inner complement. Fourteen main chapters turn inward
+  through filter, projection, black mist, boundary, and the heart, arriving at
+  “light and dark share one root; the dark children return home,” followed by
+  four Outer Chapters on zhongzheng and modern law, healing and homecoming after
+  the verdict, true virtue that does not demand forgiveness, and homecoming as
+  freedom. Philosophical and narrative writing; not legal, medical, or
+  psychotherapeutic advice.
+keywords:
+  - Zhonghua Dao
+  - The Book of Souls
+  - The Dark Children Return Home
+  - zhongzheng
+  - law
+  - healing
+  - homecoming
+  - forgiveness
+  - freedom
+  - carbon-silicon

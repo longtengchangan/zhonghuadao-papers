@@ -1,8 +1,15 @@
 {
   "package": "zhonghuadao-papers",
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "license": "CC-BY-4.0",
   "papers": [
+    {
+      "slug": "book-of-souls-2",
+      "version": "中文 V1.7 / English V1.7",
+      "date": "2026-12-31",
+      "doi": "10.5281/zenodo.25848891",
+      "concept_doi": "10.5281/zenodo.25848890"
+    },
     {
       "slug": "purple-ring",
       "version": "中文 V2.0 / English V1.1",
@@ -108,13 +115,38 @@
     },
     {
       "file": "index.html",
-      "bytes": 27892,
-      "sha256": "93e66de84da0d4558a1fa0388902a08680ee31d83ea37b878f875d82dfa19232"
+      "bytes": 29339,
+      "sha256": "e7325eb31973fad857e3fb25495c454d86c21f8dde6fdd6a13e8213698c343f0"
     },
     {
       "file": "LICENSE",
       "bytes": 19053,
       "sha256": "d07988f4be47912f75a73b44da8a9c0b602bf6c8ced69de858b848f379ecd973"
+    },
+    {
+      "file": "papers/book-of-souls-2/CITATION.cff",
+      "bytes": 1360,
+      "sha256": "691f30f8ad5c7e8da6d37b95fcf11e66b1c5b2e6982236efdec029ca1c3d25fa"
+    },
+    {
+      "file": "papers/book-of-souls-2/README.md",
+      "bytes": 3727,
+      "sha256": "e877fea4fcc0ffdd3d206bec48407155acb1f5075ce0fc9e5fafc78dcaafe354"
+    },
+    {
+      "file": "papers/book-of-souls-2/The_Book_of_Souls_II_Dark_Children_Home_EN_V1.7_20261231.pdf",
+      "bytes": 1028355,
+      "sha256": "da1e033ee43b5bb25708aa511b3ab1543570f56a2365a9626627fe4cf3deba4f"
+    },
+    {
+      "file": "papers/book-of-souls-2/灵魂之书2_中英术语表_V1.7_20261231.md",
+      "bytes": 43621,
+      "sha256": "ee8faa8fc7fa854b6646388661d52ba91270af93ea8512541377ad805ba407b2"
+    },
+    {
+      "file": "papers/book-of-souls-2/灵魂之书第二部_暗子归心_排版稿_V1.7_20261231.pdf",
+      "bytes": 1539546,
+      "sha256": "d1f5ec4c8dd414e5ae1d13e84d707d96126efdf81aefdab305f76c714dca4d66"
     },
     {
       "file": "papers/breaking-the-void/Breaking_the_Void_English_V1.3_LaoCanglongXinger.pdf",
@@ -253,13 +285,13 @@
     },
     {
       "file": "papers/purple-ring/CITATION.cff",
-      "bytes": 1413,
-      "sha256": "c09907cbb8103c33c7d5c872e2641d84002552a1c733b31d4eb6e6ffffac90ad"
+      "bytes": 1449,
+      "sha256": "547f5599d50c0ace082558b49fd343ec89aa31b756a15bfb5c8ab35404f1670c"
     },
     {
       "file": "papers/purple-ring/README.md",
-      "bytes": 3465,
-      "sha256": "39ee3be63d0ecce04cf523503d75b4789798af2a93c288c60a3ef3a1762db496"
+      "bytes": 3513,
+      "sha256": "66ebfb560bd562487e4088303120438eb21ab00ccbce507fca8138febf6c4450"
     },
     {
       "file": "papers/purple-ring/The_Purple_Ring_Realizing_the_Dao_EN_V1.1_20261230.pdf",
@@ -413,8 +445,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 11590,
-      "sha256": "5b761c9809b5c52a00d5c36e30a217901e1ea4fb7914632b62a2e511eabeec43"
+      "bytes": 13020,
+      "sha256": "5306b4ceca33a2b0e3307ddeb1ff719141cf54692da1b412c6b5a0bb3c5d711f"
     }
   ]
 }
